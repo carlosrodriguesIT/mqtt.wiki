@@ -1,6 +1,8 @@
-Welcome to the mqtt arduino ethernet shield wiki!
+# Welcome to the mqtt arduino ethernet shield wiki!
 
 ![](https://s31.postimg.org/bu7r4adcb/IMG_9290.jpg)
+
+### **1-Introdution**
 
 MQTT is a Client Server publish/subscribe messaging transport protocol. It is light weight, open, simple, and designed so as to be easy to implement. These characteristics make it ideal for use in many situations, including constrained environments such as for communication in Machine to Machine (M2M) and Internet of Things (IoT) contexts where a small code footprint is required and/or network bandwidth is at a premium.
 
@@ -17,6 +19,8 @@ Three qualities of service for message delivery:
       
 * A small transport overhead and protocol exchanges minimized to reduce network traffic.
 * A mechanism to notify interested parties when an abnormal disconnection occurs.
+
+### **2-Work**
 
 In this implementation I use a Arduino MEGA2560 that is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button, and a Ethernet Shield Mega compatible with the board.
 
@@ -39,8 +43,7 @@ And the result from my dashboard:
 
 ![](https://s31.postimg.org/iq16f64nv/temperature.png)
 
-
-Issues:
+### **3-Issues:**
 
 1. The Pinout of the ethernet shield and the LCD display.
 1. The function that ping the server to keep the mqtt connection alive, not work well in my implementation.
@@ -48,7 +51,7 @@ Issues:
 ![](https://s31.postimg.org/pb02fvcaj/code.png)
 
 
-References:
+### **References:**
 
 * [1]http://mqtt.org/
 * [2]https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/mqtt-v3.1.1.html   
