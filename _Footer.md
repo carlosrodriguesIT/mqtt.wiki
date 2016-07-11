@@ -1,0 +1,1 @@
+![](http://www.pentaho.com/sites/default/files/iot-top-level-new.png)
