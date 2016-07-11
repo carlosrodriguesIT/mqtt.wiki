@@ -50,9 +50,9 @@ Issues:
 
 References:
 
-http://mqtt.org/
-https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/mqtt-v3.1.1.html   
-https://learn.adafruit.com/mqtt-adafruit-io-and-you/arduino-plus-library-setup?view=all
+* [1]http://mqtt.org/
+* [2]https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/mqtt-v3.1.1.html   
+* [3]https://learn.adafruit.com/mqtt-adafruit-io-and-you/arduino-plus-library-setup?view=all
 
 
 
