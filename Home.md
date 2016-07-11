@@ -1,4 +1,4 @@
-Welcome to the mqqt wiki!
+Welcome to the mqqt arduino ethernet shield wiki!
 
 ![](https://s31.postimg.org/bu7r4adcb/IMG_9290.jpg)
 
