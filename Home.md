@@ -102,7 +102,7 @@ The adafruit library apply a class name Adafruit_MQTT_Publish[5] to implement Qo
 
 1- QoS 0(at most once) This first one is a minimal level of implementation and it guarantees a best effort delivery, like UDP in TCP/IP standard protocol suite. A message won’t be acknowledged by the receiver or stored and redelivered by the sender. This is often called “fire and forget” and provides the same guarantee as the underlying TCP protocol.
 
-1- QoS 1(at least once) When using QoS level 1, it is guaranteed that a message will be delivered at least once to the receiver. But the message can also be delivered more than once, in fact from the capture of wireshark in the image below you see that the flag from the mosquitto publisher setup to qos=1 send 4 [PSH, ACK] packets that ensures the message is ACK to the receiver. 
+1- QoS 1(at least once) When using QoS level 1, it is guaranteed that a message will be delivered at least once to the receiver. But the message can also be delivered more than once, in fact from the capture of wireshark in the image below you see that the flag from the mosquitto[6] publisher setup to qos=1 send 4 [PSH, ACK] packets that ensures the message is ACK to the receiver. 
 
 2- QoS 2(at least once)This is thehighest QoS, it guarantees that each message is received only once by the counterpart. It is the safest and also the slowest quality of service level. The guarantee is provided by two flows there and back between sender and receiver.[4] From the wireshark capture you can see that the mosquitto publisher setup send 6 [PSH, ACK] packets, given a more overhead in the transmission, but ensuring that the package is delivered in good condition.
 
@@ -126,6 +126,7 @@ The adafruit library apply a class name Adafruit_MQTT_Publish[5] to implement Qo
 * [3]https://learn.adafruit.com/mqtt-adafruit-io-and-you/arduino-plus-library-setup?view=all
 * [4]http://www.hivemq.com/blog/mqtt-essentials-part-6-mqtt-quality-of-service-levels
 * [5]https://github.com/adafruit/Adafruit_MQTT_Library
+* [6]https://mosquitto.org/
 
 
 
