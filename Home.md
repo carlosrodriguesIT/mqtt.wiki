@@ -117,6 +117,8 @@ The adafruit library apply a class name Adafruit_MQTT_Publish[5] to implement Qo
 
 ### **5-Conclusion:**
 
+MQTT is a protocol designed for communication on low-bandwidth and high-latency wireless networks, like WSN (Wireless Sensor Network) and devices in the world of Internet of things, arquitecture one-to-many communications pattern where messages are never sent directly from sender to receiver. Instead, they are sent to a message broker that filters the message and delivers it only to the recipients that have claimed an interest in that message[7].
+
 **_writing..._**
 
 ### **References:**
@@ -127,7 +129,7 @@ The adafruit library apply a class name Adafruit_MQTT_Publish[5] to implement Qo
 * [4]http://www.hivemq.com/blog/mqtt-essentials-part-6-mqtt-quality-of-service-levels
 * [5]https://github.com/adafruit/Adafruit_MQTT_Library
 * [6]https://mosquitto.org/
-
+* [7]Professional Android Open Accessory Programming with Arduino By Andreas Göransson & David Cuartielles Ruiz.
 
 
 
