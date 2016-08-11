@@ -41,6 +41,10 @@ And the eletronic scheme you can see below:
 
 And the result from my dashboard:
 
+![dashboard](http://imgur.com/a/Xi3Z8)
+
+And the fees from adafruit dashboard:
+
 ![](https://s31.postimg.org/iq16f64nv/temperature.png)
 
 ### **3-QoS:**
