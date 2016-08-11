@@ -41,7 +41,7 @@ And the eletronic scheme you can see below:
 
 And the result from my dashboard:
 
-![dashboard](https://postimg.org/image/uypgexz8b/)
+![dashboard](https://s9.postimg.org/dy6k69m73/dashboardesp8266.png)
 
 And the fees from adafruit dashboard:
 
